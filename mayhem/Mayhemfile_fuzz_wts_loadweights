@@ -1,0 +1,10 @@
+project: savantenvs/tensorrtx
+target: fuzz_wts_loadweights
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_wts_loadweights/testsuite
+
+cmds:
+  - cmd: /mayhem/mayhem/build/fuzz_wts_loadweights
+    libfuzzer: true
+    timeout: 5

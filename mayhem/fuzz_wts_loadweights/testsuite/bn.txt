@@ -1,0 +1,5 @@
+4
+bn.weight 2 3f800000 3f800000
+bn.bias 2 0 0
+bn.running_mean 2 0 0
+bn.running_var 2 3f800000 3f800000

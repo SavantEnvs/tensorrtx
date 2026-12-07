@@ -1,0 +1,10 @@
+project: savantenvs/tensorrtx
+target: fuzz_yolo11_obb_seg
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_yolo11_obb_seg/testsuite
+
+cmds:
+  - cmd: /mayhem/mayhem/build/fuzz_yolo11_obb_seg
+    libfuzzer: true
+    timeout: 5
